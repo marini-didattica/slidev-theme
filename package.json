@@ -17,6 +17,7 @@
 	"slidev": {
 		"colorSchema": "both",
 		"defaults": {
+			"download": true,
 			"fonts": {
 				"sans": "iA Writer Quattro",
 				"mono": "Fira Code",

@@ -17,7 +17,9 @@ It packages everything visual that used to live in the deck repos:
   and `.eyebrow`;
 - component theme tokens for the [`slidev-addons-russell`](../addons) components;
 - the persistent `global-top.vue` topic kicker and `global-bottom.vue` footer;
-- the bundled fonts (iA Writer Quattro + Fira Code) and their defaults.
+- the bundled fonts (iA Writer Quattro + Fira Code) and their defaults;
+- `download: true` as a Slidev default, so every deck gets the built-in
+  "Download as PDF" button and exports its PDF during `slidev build`.
 
 ## Usage
 
